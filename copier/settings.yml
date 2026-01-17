@@ -1,0 +1,10 @@
+---
+_min_copier_version: "9"
+_subdirectory: template
+_answers_file: .copier/answers.yml
+_envops:
+  undefined: jinja2.StrictUndefined
+_jinja_extensions:
+  - copier_template_extensions.TemplateExtensionLoader
+  - copier/extensions/context.py:ContextUpdater
+  - copier/extensions/version.py:VersionExtension

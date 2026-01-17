@@ -1,0 +1,9 @@
+---
+python_version:
+  type: str
+  help: "Python version to use:"
+  default: ">=3.12"
+  validator: >-
+    {% if not (python_version | is_version_specifier) %}
+    Python version must be a valid PEP 440 version specifier (e.g., >=3.12, ~=3.12, ==3.12.*).
+    {% endif %}
