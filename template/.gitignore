@@ -1,0 +1,28 @@
+# byte-compiled and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.rumdl_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# build artifacts
+*.egg-info/
+build/
+dist/
+
+# environments
+.env
+.venv/
+.python-version
+
+# logs
+*.log
+
+# editors and os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
